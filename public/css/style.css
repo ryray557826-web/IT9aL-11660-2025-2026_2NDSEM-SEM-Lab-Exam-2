@@ -1,0 +1,90 @@
+body {
+    background-color: #f0f4f8; /* Light Blue-Grey Background */
+    font-family: 'Inter', sans-serif;
+}
+
+/* Yellow-Green Gradient Header */
+h2.fw-bold {
+    color: #2d3748;
+    border-left: 5px solid #84cc16; /* Green */
+    padding-left: 15px;
+}
+
+.bento-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-top: 4px solid #3b82f6; /* Blue Accent */
+}
+
+.table-container {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+/* Table Header - Blue */
+.table-dark {
+    background-color: #1e3a8a !important; /* Deep Blue */
+    border: none;
+}
+
+/* Stock Badge - Green */
+.badge-stock {
+    background: #dcfce7;
+    color: #166534;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Status Badge - Yellow (Unpaid) */
+.badge-unpaid {
+    background: #fef9c3;
+    color: #854d0e;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+/* Status Badge - Green (Paid) */
+.badge-paid {
+    background: #dcfce7;
+    color: #166534;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+/* Buttons - Blue & Green */
+.btn-primary {
+    background-color: #3b82f6; /* Blue */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+.btn-success {
+    background-color: #22c55e; /* Green */
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #16a34a;
+}
+
+.btn-edit {
+    color: #3b82f6; /* Blue */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-delete {
+    color: #ef4444; /* Red for danger */
+    background: none;
+    border: none;
+    font-weight: 600;
+}
