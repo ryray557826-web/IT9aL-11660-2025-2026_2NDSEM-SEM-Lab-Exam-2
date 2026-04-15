@@ -76,6 +76,9 @@
     <div class="mt-4">
         <a href="{{ route('rice.index') }}" class="text-decoration-none fw-bold text-secondary">← Back to Inventory</a>
     </div>
+    <div class="mt-4">
+        <a href="{{ route('payments.history') }}" class="text-decoration-none fw-bold text-secondary">← Go to Payments</a>
+    </div>
 </div>
 </body>
 </html>

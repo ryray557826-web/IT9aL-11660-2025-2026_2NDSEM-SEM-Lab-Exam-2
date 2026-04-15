@@ -11,10 +11,6 @@
 <div class="container py-5">
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h2 class="fw-bold m-0">🌾 Rice Inventory</h2>
-        <form method="POST" action="{{ route('logout') }}">
-            @csrf
-            <button type="submit" class="btn btn-outline-danger btn-sm">Logout</button>
-        </form>
     </div>
 
     <div class="bento-card mb-4">
@@ -67,6 +63,10 @@
     <div class="mt-4">
         <a href="{{ route('orders.index') }}" class="text-decoration-none fw-bold text-primary">→ Go to Order Management</a>
     </div>
+    <div class="mt-4">
+        <a href="{{ route('payments.history') }}" class="text-decoration-none fw-bold text-secondary">← Go to Payments</a>
+    </div>
+
 </div>
 </body>
 </html>

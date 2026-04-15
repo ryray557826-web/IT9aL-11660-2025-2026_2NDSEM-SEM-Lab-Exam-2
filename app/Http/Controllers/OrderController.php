@@ -48,4 +48,13 @@ class OrderController extends Controller
         $order->delete();
         return back();
     }
+    public function paymentHistory()
+{
+    $orders = \App\Models\Order::latest()->get();
+    
+    $totalPaid = \App\Models\Order::where('status', 'paid')->sum('total_price');
+    $totalPending = \App\Models\Order::where('status', 'pending')->sum('total_price');
+
+    return view('payments.history', compact('orders', 'totalPaid', 'totalPending'));
+}
 }

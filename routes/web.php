@@ -21,8 +21,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::post('/orders', [OrderController::class, 'store'])->name('orders.store');
     Route::delete('/orders/{order}', [OrderController::class, 'destroy'])->name('orders.destroy');
     
+    Route::get('/payments/history', [OrderController::class, 'paymentHistory'])->name('payments.history');
     Route::patch('/orders/{order}/pay', [OrderController::class, 'markAsPaid'])->name('orders.pay');
-
+    Route::get('/payments/history', [OrderController::class, 'paymentHistory'])->name('payments.history');  
+    
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
